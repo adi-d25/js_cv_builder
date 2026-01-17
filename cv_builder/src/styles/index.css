@@ -1,0 +1,459 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: #f8f9fa;
+    color: #1a1a1a;
+    line-height: 1.5;
+}
+
+.cv-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 50px 60px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.name {
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 0.5rem 0;
+    color: #111;
+}
+
+.first-name {
+    /* optional: make first name stand out a bit */
+    color: #1e40af; /* or any color you like */
+}
+
+.last-name {
+    color: #111;
+}
+
+.contact {
+    text-align: center;
+    font-size: 1.15rem;
+    color: #444;
+    margin-bottom: 2.5rem;
+}
+
+.contact span:not(:last-child)::after {
+    /* content: " • "; */
+    margin: 0 0.6rem;
+    color: #888;
+}
+
+h2 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #111;
+    margin: 2.2rem 0 1.1rem;
+    border-bottom: 2px solid #6366f1;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.experience-item {
+    margin-bottom: 2rem;
+}
+
+.company {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.2rem;
+}
+
+.position {
+    font-size: 1.1rem;
+    color: #374151;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.responsibility {
+    font-size: 1rem;
+    color: #4b5563;
+    margin: 0.6rem 0 1rem;
+    line-height: 1.6;
+}
+
+.dates {
+    font-size: 0.98rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.education-item {
+    margin-bottom: 1.5rem;
+}
+
+.school {
+    font-size: 1.22rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.3rem;
+}
+
+.major {
+    font-size: 1.05rem;
+    color: #374151;
+    margin-bottom: 0.4rem;
+}
+
+.graduation {
+    font-size: 0.98rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------- */
+/*  CONTACT DETAILS */
+/* --------------------------------------------------------------------------- */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.name-inputs {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.first-name-input,
+.last-name-input {
+    flex: 1;
+    font-size: 2.4rem;
+    font-weight: 700;
+    padding: 0.5rem 0;
+    border: none;
+    border-bottom: 2px solid #e2e8f0;
+    background: transparent;
+    color: #111;
+    outline: none;
+}
+
+.first-name-input:focus,
+.last-name-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.contact-inputs {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.15rem;
+    color: #444;
+}
+
+.email-input,
+.phone-input {
+    flex: 1;
+    font-size: 1.15rem;
+    padding: 0.6rem 0;
+    border: none;
+    border-bottom: 1px solid #d1d5db;
+    background: transparent;
+    color: #444;
+    outline: none;
+}
+
+.email-input:focus,
+.phone-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.separator {
+    color: #888;
+    font-size: 1.2rem;
+    user-select: none;
+}
+
+/* Disabled state */
+input:disabled {
+    color: #6b7280;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* --------------------------------------------------------------------------- */
+/*  WORK EXPERIENCE */
+/* --------------------------------------------------------------------------- */
+
+.experience-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.experience-form h2 {
+    margin: 0 0 1.2rem 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 2px solid #6366f1;
+    padding-bottom: 0.5rem;
+}
+
+.company-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.company-input {
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 0.5rem 0;
+    border: none;
+    border-bottom: 2px solid #e2e8f0;
+    background: transparent;
+    color: #1f2937;
+    outline: none;
+}
+
+.company-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.position-input {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0.5rem 0;
+    border: none;
+    border-bottom: 1px solid #d1d5db;
+    background: transparent;
+    color: #374151;
+    outline: none;
+}
+
+.position-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.responsibility-input {
+    margin: 0.8rem 0;
+}
+
+.responsibility-textarea {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.6;
+    padding: 0.8rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    resize: vertical;
+    min-height: 100px;
+    background: #f9fafb;
+    color: #374151;
+    outline: none;
+}
+
+.responsibility-textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+.dates-inputs {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1rem;
+    color: #6b7280;
+}
+
+.date-input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #f9fafb;
+    color: #374151;
+    font-weight: 500;
+}
+
+.date-input:focus {
+    border-color: #6366f1;
+    outline: none;
+}
+
+.date-separator {
+    color: #9ca3af;
+    font-weight: 500;
+    user-select: none;
+}
+
+/* Disabled state */
+input:disabled,
+textarea:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    background: #f3f4f6;
+}
+
+/* --------------------------------------------------------------------------- */
+/*  SCHOOL DETAILS */
+/* --------------------------------------------------------------------------- */
+
+.education-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+.education-form h2 {
+    margin: 0 0 1.2rem 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 2px solid #6366f1;
+    padding-bottom: 0.5rem;
+}
+
+.school-input {
+    font-size: 1.22rem;
+    font-weight: 700;
+    padding: 0.6rem 0;
+    border: none;
+    border-bottom: 2px solid #e2e8f0;
+    background: transparent;
+    color: #1f2937;
+    outline: none;
+}
+
+.school-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.major-input {
+    font-size: 1.05rem;
+    font-weight: 500;
+    padding: 0.6rem 0;
+    border: none;
+    border-bottom: 1px solid #d1d5db;
+    background: transparent;
+    color: #374151;
+    outline: none;
+}
+
+.major-input:focus {
+    border-bottom-color: #6366f1;
+}
+
+.graduation-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.6rem;
+}
+
+.graduation-label {
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: #6b7280;
+    white-space: nowrap;
+}
+
+.graduation-input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #f9fafb;
+    color: #374151;
+    font-size: 0.98rem;
+    font-weight: 500;
+}
+
+.graduation-input:focus {
+    border-color: #6366f1;
+    outline: none;
+}
+
+.save-btn {
+    margin-top: 1rem;
+    padding: 0.7rem 1.4rem;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.save-btn:hover {
+    background: #4f46e5;
+}
+
+/* Disabled inputs */
+input:disabled {
+    opacity: 0.65;
+    background: #f3f4f6;
+    cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------------- */
+/*  BUTTONS */
+/* --------------------------------------------------------------------------- */
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* or center / flex-end depending on your preference */
+}
+
+.btn {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    min-width: 100px;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Done / Submit button – prominent */
+.btn-primary {
+    background-color: #6366f1; /* indigo – or your accent color */
+    color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: #4f46e5;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);
+}
+
+/* Edit button – secondary, less dominant */
+.btn-secondary {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background-color: #e2e8f0;
+    border-color: #a5b4fc;
+}
